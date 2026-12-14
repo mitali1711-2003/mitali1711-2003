@@ -21,16 +21,22 @@
 
 **Programming:**
     Python, SQL, JavaScript
+    
 **Machine Learning:**
-    Regression, ClassificaKon, Feature Engineering, Model EvaluaKon
+    Regression, ClassificaKon, Feature Engineering, Model Evaluation
+    
 **Deep Learning & AI:**
-    ANN, CNN, NLP, Computer Vision, XAI
+    ANN, CNN, NLP, Computer Vision
+    
 **Libraries:**
     Scikit-learn, OpenCV, YOLO, Pandas, NumPy, Matplotlib
+    
 **GeneraEve AI:**
     LLMs, Prompt Engineering, RAG
+    
 **Databases:**
     MySQL
+    
 **Tools:**
     Jupyter Notebook, Google Colab, Git, GitHub, VS Code
 
