@@ -19,17 +19,20 @@
 
 ### 🛠️ Tech Stack
 
-**Languages**
-Python | JavaScript | HTML | CSS | SQL
-
-**Frameworks & Libraries**
-React | Flask | FastAPI | Tailwind CSS | Scikit-learn
-
-**Databases**
-SQLite | PostgreSQL | SQLAlchemy
-
-**Tools**
-Git | GitHub | VS Code | Vercel
+**Programming:**
+    Python, SQL, JavaScript
+**Machine Learning:**
+    Regression, ClassificaKon, Feature Engineering, Model EvaluaKon
+**Deep Learning & AI:**
+    ANN, CNN, NLP, Computer Vision, XAI
+**Libraries:**
+    Scikit-learn, OpenCV, YOLO, Pandas, NumPy, Matplotlib
+**GeneraEve AI:**
+    LLMs, Prompt Engineering, RAG
+**Databases:**
+    MySQL
+**Tools:**
+    Jupyter Notebook, Google Colab, Git, GitHub, VS Code
 
 ### 🚀 Featured Projects
 
